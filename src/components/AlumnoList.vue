@@ -19,32 +19,43 @@
               <th>Acciones</th>
             </tr>
           </thead>
-          <tbody>
 
+          <tbody>
             <tr v-for="alumno in alumnos" :key="alumno.id">
               <td>{{ alumno.id }}</td>
               <td>{{ alumno.nombreCompleto }}</td>
               <td>{{ alumno.numeroControl }}</td>
               <td>{{ alumno.semestre }}</td>
-              <!-- ?. → Operador seguro: evita error si "carrera" no existe -->
-              <td>{{ alumno.carrera?.nombre || 'Sin asignar' }}</td>
-              <td>
 
-                <button 
-                  class="btn btn-sm btn-warning me-2" 
+              <!-- Se muestra el ID de la carrera -->
+              <td>
+                Carrera #{{ alumno.carreraId }}
+              </td>
+
+              <td>
+                <button
+                  class="btn btn-sm btn-warning me-2"
                   @click="$emit('editar', alumno)"
                 >
                   ✏️ Editar
                 </button>
-                <button 
-                  class="btn btn-sm btn-danger" 
+
+                <button
+                  class="btn btn-sm btn-danger"
                   @click="$emit('eliminar', alumno.id)"
+                  :disabled="alumnosEnUso[alumno.id]"
+                  :title="
+                    alumnosEnUso[alumno.id]
+                      ? 'No se puede eliminar, tiene inscripciones'
+                      : 'Eliminar registro'
+                  "
                 >
                   🗑️ Eliminar
                 </button>
               </td>
             </tr>
           </tbody>
+
         </table>
       </div>
     </div>
@@ -52,13 +63,14 @@
 </template>
 
 <script setup>
-
-const props = defineProps({
+defineProps({
   alumnos: {
     type: Array,
-    required: true,
-    // Valor por defecto por si llega vacío
     default: () => []
+  },
+  alumnosEnUso: {
+    type: Object,
+    default: () => ({})
   }
 })
 </script>

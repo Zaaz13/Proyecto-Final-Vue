@@ -1,0 +1,139 @@
+{
+  "alumnos": [
+    {
+      "id": "1",
+      "nombreCompleto": "Juan Pérez López",
+      "numeroControl": "20230001",
+      "carreraId": 1,
+      "semestre": 6
+    },
+    {
+      "id": "2",
+      "nombreCompleto": "María García Torres",
+      "numeroControl": "20230002",
+      "carreraId": 2,
+      "semestre": 4
+    },
+    {
+      "id": "3",
+      "nombreCompleto": "Luis Fernández Castillo",
+      "numeroControl": "20220150",
+      "carreraId": 1,
+      "semestre": 8
+    },
+    {
+      "id": "4",
+      "nombreCompleto": "María Flores",
+      "numeroControl": "2022330",
+      "carreraId": 2,
+      "semestre": 7
+    }
+  ],
+  "proyectos": [
+    {
+      "id": "1",
+      "nombre": "Sistema de Monitoreo Ambiental",
+      "descripcion": "Desarrollo de sensores IoT para medir calidad del aire y temperatura en la región.",
+      "fechaInicio": "2026-01-15",
+      "fechaTermino": "2026-11-15",
+      "docenteId": 101
+    },
+    {
+      "id": "2",
+      "nombre": "Plataforma Web de Control de Asistencia",
+      "descripcion": "Aplicación para registro automatizado de entradas y salidas de alumnos en el centro.",
+      "fechaInicio": "2026-02-01",
+      "fechaTermino": null,
+      "docenteId": 102
+    }
+  ],
+  "participaciones": [
+    {
+      "id": "1",
+      "alumnoId": 1,
+      "proyectoId": 1,
+      "tipoParticipacionId": 1,
+      "fechaInicio": "2026-02-01",
+      "fechaTermino": "2026-07-01"
+    },
+    {
+      "id": "2",
+      "alumnoId": 2,
+      "proyectoId": 2,
+      "tipoParticipacionId": 2,
+      "fechaInicio": "2026-02-15",
+      "fechaTermino": null
+    },
+    {
+      "id": "3",
+      "alumnoId": 4,
+      "proyectoId": 1,
+      "tipoParticipacionId": 1,
+      "fechaInicio": "2026-01-12",
+      "fechaTermino": "2026-06-25"
+    }
+  ],
+  "tiposParticipacion": [
+    {
+      "id": "1",
+      "nombre": "Servicio social"
+    },
+    {
+      "id": "2",
+      "nombre": "Residencia profesional"
+    },
+    {
+      "id": "3",
+      "nombre": "Servicio social (no oficial)"
+    },
+    {
+      "id": "4",
+      "nombre": "Residencia profesional (no oficial)"
+    },
+    {
+      "id": "5",
+      "nombre": "Proyecto de investigación"
+    }
+  ],
+  "carreras": [
+    {
+      "clave": 1,
+      "nombre": "Ingeniería en Sistemas Computacionales",
+      "nivelId": 1,
+      "id": "G4NXkEduKpE"
+    },
+    {
+      "clave": 2,
+      "nombre": "Ingeniería Ambiental",
+      "nivelId": 1,
+      "id": "GziRVsWYNcE"
+    }
+  ],
+  "docentes": [
+    {
+      "numeroEmpleado": 101,
+      "nombreCompleto": "Dr. Carlos Alberto Méndez Sánchez",
+      "id": "izMzJAJU7N0"
+    },
+    {
+      "numeroEmpleado": 102,
+      "nombreCompleto": "Mtra. Ana Lucía Ruiz López",
+      "id": "MuteiE5B9uI"
+    }
+  ],
+  "nivelesCarrera": [
+    {
+      "id": "1",
+      "nombre": "Licenciatura / Ingeniería"
+    },
+    {
+      "id": "2",
+      "nombre": "Maestría"
+    },
+    {
+      "id": "3",
+      "nombre": "Doctorado"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
